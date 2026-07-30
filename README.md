@@ -10,9 +10,9 @@ An [n8n community node](https://docs.n8n.io/integrations/community-nodes/) that 
 
 ## 📦 Attribution
 
-This package is a **fork / extension** of [`n8n-nodes-excel-form-writer`](https://github.com/snytex/n8n-nodes-excel-form-writer) by **snytex** ([@snytex](https://github.com/snytex)), used and redistributed under the MIT License.
+This package is an **adaptation for [n8n](https://n8n.io)** of [`n8n-nodes-excel-form-writer`](https://github.com/snytex/n8n-nodes-excel-form-writer) by **snytex** ([@snytex](https://github.com/snytex)), used and redistributed under the MIT License.
 
-**My role** (maintained and published as `n8n-nodes-excel-binary-writer` by [Theo Rossetto](https://www.npmjs.com/~th.rossetto)): repackaged and published this version to npm with binary-writing support.
+Maintained and published as `n8n-nodes-excel-binary-writer` by [Théo Rossetto](https://github.com/TheoRossetto).
 
 All original copyright is retained — see [`LICENSE`](./LICENSE).
 
